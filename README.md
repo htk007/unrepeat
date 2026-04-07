@@ -1,4 +1,4 @@
-# 🔁 unrepeat — Stop AI From Making the Same Mistake Twice
+# 🔁 unrepeat: Stop AI From Making the Same Mistake Twice
 
 > **AI tools repeat the same mistakes because they don't learn from experience. unrepeat fixes that.**
 

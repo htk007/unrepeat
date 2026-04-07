@@ -1,0 +1,33 @@
+# unrepeat Configuration
+# Customize this for your project.
+
+# Auto-increment lesson IDs when adding via CLI
+auto_id: true
+
+# Warn when lessons.md exceeds this count (suggest archival)
+max_lessons: 200
+
+# Categories enabled for this project (remove unused ones to reduce noise)
+categories:
+  - LANG
+  - FW
+  - TOOL
+  - ARCH
+  - PERF
+  - SEC
+  - TEST
+  - GEN
+
+# Your project's tech stack (helps AI filter relevant lessons)
+# Uncomment and edit:
+# stack:
+#   - python
+#   - django
+#   - react
+#   - typescript
+#   - docker
+
+# Severity levels that AI must always check before proceeding
+# (lessons with these severities are treated as blockers)
+blocking_severities:
+  - critical
